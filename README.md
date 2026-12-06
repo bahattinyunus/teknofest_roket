@@ -104,3 +104,7 @@ Bu proje açık kaynak felsefesini destekler. Önerilerinizi ve katkılarınız�
   <p>Made with ❤️ and 🚀 by Bahattin Yunus</p>
   <p>© 2026 All Rights Reserved</p>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
